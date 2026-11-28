@@ -17,21 +17,39 @@
     padding: 40px;
     max-width: 1300px;
     margin: auto;
+    /* z-index: 2; */
+    /* position: relative; */
+      background:
+    linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+    url("rasm.jpg") center / cover no-repeat fixed;
+
 }
-.sector1{
-    
+.obti{
+     background-image: url(./Mask\ Group\ \(9\).png);
+    /* position: relative; */
+    /* z-index: -3; */
+    max-width: 1300px;
+    margin: auto;
+}
+.sector1{  
     display: flex;
     justify-content: space-between;
     align-items: center;
     max-width: 1300px;
     margin: auto;
+    /* z-index: 3; */
+    /* position: relative; */
+      background:
+    linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+    url("rasm.jpg") center / cover no-repeat fixed;
+
 
 }
 .text{
     margin-top: -100px;
 }
 .sectori2{
-    padding: 50px 0px 40px 50px;
+    padding: 50px 40px 0px 50px;
 }
 .food1{
     width: 230px;
@@ -49,6 +67,9 @@
     text-align: center;
     padding:20px;
    
+}
+.qq{
+    display: none;
 }
 .food3{
     width: 230px;
@@ -215,6 +236,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-top: 100px;
 }
 .new{
     margin-top: -70px;
@@ -247,7 +269,7 @@
  
     .h1{
         
-        font-size: 40px;
+        font-size: 10px;
     }
     .text{
         text-align: start;
@@ -279,24 +301,25 @@
         
     }
     .pizza{
-        width: 110%;
+        width: 100%;
         
     }
     .pizza2{
-        width: 110%;
+        width: 100%;
         
     }
     .pizza3{
-        width: 110%;
+        width: 100%;
         
     }
     .pizza4{
-        width: 110%;
+        width: 100%;
         
     }
     .tabaq{
-        width: 100%;
-        margin-left: -20px;
+        
+        width: 80%;
+        margin-right: 300px;
         display: none;
     }
     .bof{
@@ -306,6 +329,9 @@
     .foot2{
         display: none;
     }
+    .top{
+        display: none;
+    }
     .group{
         display: flex;
         justify-content: space-between;
@@ -313,5 +339,8 @@
     }
     .oxir{
         display: none;
+    }
+    .qq{
+        display: block;
     }
 }
