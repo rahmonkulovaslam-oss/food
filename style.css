@@ -93,7 +93,115 @@
  text-align: end;
  margin-right: 160px;
  margin-top: 20px;
+ max-width: 1300px;
+ margin: auto;
 }
+.brow{
+    max-width: 1300px;
+    margin: auto;
+}
+.glavni{
+    max-width: 1300px;
+    margin: auto;
+
+}
+.section3{
+    max-width: 1300px;
+    margin: auto;
+    padding: 40px;
+}
+.pizza{
+    width: 287px;
+    height: 280px;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: start;
+    background-color: #E6F3F5;
+    box-shadow: 0px 0px 3px 3px rgb(226, 225, 225);
+}
+.pizza2{
+    width: 287px;
+    height: 280px;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: start;
+    background-color: #E6F3F5;
+     box-shadow: 0px 0px 3px 3px rgb(226, 225, 225);
+}
+.pizza3{
+    width: 287px;
+    height: 280px;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: start;
+    background-color: #EAEEFA;
+     box-shadow: 0px 0px 3px 3px rgb(226, 225, 225);
+
+}
+.pizza4{
+    width: 287px;
+    height: 280px;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: start;
+    background-color: #F9EEF3;
+     box-shadow: 0px 0px 3px 3px rgb(226, 225, 225);
+
+}
+.pizza5{
+    width: 287px;
+    height: 280px;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: start;
+    background-color:#F0FEEB;
+     box-shadow: 0px 0px 3px 3px rgb(226, 225, 225);
+
+}
+.pizza6{
+    width: 287px;
+    height: 280px;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: start;
+    background-color:#F0F4D8;
+     box-shadow: 0px 0px 3px 3px rgb(226, 225, 225);
+
+}
+.pizza7{
+    width: 287px;
+    height: 280px;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: start;
+    background-color:#F3F7D9;
+     box-shadow: 0px 0px 3px 3px rgb(226, 225, 225);
+
+}
+.pizza8{
+    width: 287px;
+    height: 280px;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: start;
+    background-color:#EAEEFA;
+     box-shadow: 0px 0px 3px 3px rgb(226, 225, 225);
+
+}
+.foot{
+    display: flex;
+   gap: 15px;
+}
+.foot2{
+    display: flex;
+   gap: 15px;
+   margin-top: 30px;
+}
+.group{
+    display: none;
+
+}
+
 
 
 @media (max-width:550px){
@@ -120,5 +228,55 @@
     .text{
         text-align: start;
         padding-left: 20px;
+    }
+    .brow{
+        font-size: 10px;
+    }
+    .food1{
+        display: none;
+    }
+    .food2{
+        display: none;
+    }
+    .food5{
+        display: none;
+    }
+    .food{
+        display: none;
+    }
+    .next{
+        display: none;
+    }
+    .glavni{
+        
+    }
+    .foot{
+        flex-direction: column;
+        width: 100%;
+        
+    }
+    .pizza{
+        width: 110%;
+        
+    }
+    .pizza2{
+        width: 110%;
+        
+    }
+    .pizza3{
+        width: 110%;
+        
+    }
+    .pizza4{
+        width: 110%;
+        
+    }
+    .foot2{
+        display: none;
+    }
+    .group{
+        display: flex;
+        justify-content: space-between;
+        padding: 30px 30px 30px 30px;
     }
 }
