@@ -1,0 +1,83 @@
+
+.box{
+    display: flex;
+
+}
+.box1{
+    margin-left: 170px;
+    display: flex;
+    gap: 50px;
+}
+.box2{
+    display: flex;
+    gap: 50px;
+    margin-left: 170px;
+}
+.header{
+    padding: 40px;
+    max-width: 1300px;
+    margin: auto;
+}
+.sector1{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1300px;
+    margin: auto;
+
+}
+.sectori2{
+    padding: 50px 0px 40px 50px;
+}
+.food1{
+    width: 230px;
+    height: 175px;
+    border-radius: 8px;
+    background-color: #F0FEEB;
+    text-align: center;
+    padding: 20px;
+}
+.food2{
+    width: 230px;
+    height: 195px;
+    border-radius: 8px;
+    background-color:#E6F3F5;
+    text-align: center;
+    padding:20px;
+   
+}
+.kursor{
+   margin-left: 90px;
+   margin-top: -55px;
+   
+    position: absolute;
+}
+
+
+@media (max-width:550px){
+    .box1{
+        display: none;
+    }
+    .box3{
+        display: none;
+    }
+    .header{
+       
+        padding: 25px;
+    }
+    .sector1{
+        flex-direction: column;
+    }
+    .tabaq{
+      
+    }
+    .h1{
+        
+        font-size: 40px;
+    }
+    .text{
+        text-align: start;
+        padding-left: 20px;
+    }
+}
