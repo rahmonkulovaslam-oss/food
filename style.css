@@ -244,9 +244,7 @@
     .sector1{
         flex-direction: column;
     }
-    .tabaq{
-      
-    }
+ 
     .h1{
         
         font-size: 40px;
@@ -254,6 +252,7 @@
     .text{
         text-align: start;
         padding-left: 20px;
+        padding-top: 80px;
     }
     .brow{
         font-size: 10px;
@@ -273,9 +272,7 @@
     .next{
         display: none;
     }
-    .glavni{
-        
-    }
+  
     .foot{
         flex-direction: column;
         width: 100%;
@@ -297,6 +294,15 @@
         width: 110%;
         
     }
+    .tabaq{
+        width: 100%;
+        margin-left: -20px;
+        display: none;
+    }
+    .bof{
+        display: none;
+
+    }
     .foot2{
         display: none;
     }
@@ -304,5 +310,8 @@
         display: flex;
         justify-content: space-between;
         padding: 30px 30px 30px 30px;
+    }
+    .oxir{
+        display: none;
     }
 }
